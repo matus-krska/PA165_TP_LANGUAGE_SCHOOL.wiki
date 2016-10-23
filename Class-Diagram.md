@@ -1,1 +1,1 @@
-Coming soon!
+![Class Diagram](https://github.com/matus-krska/PA165_TP_LANGUAGE_SCHOOL/blob/master/WikiSrc/LanguageSchool_ClassDiag_1stMil.jpg)
