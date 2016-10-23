@@ -5,7 +5,7 @@ Both, students and lecturers, can look at their current schedule.
 
 **It works with following entities:**
 
-* Course
-* Lecture
-* Student
-* Lecturer
+* [Course](https://github.com/matus-krska/PA165_TP_LANGUAGE_SCHOOL/wiki/Course)
+* [Lecture](https://github.com/matus-krska/PA165_TP_LANGUAGE_SCHOOL/wiki/Lecture)
+* [Student](https://github.com/matus-krska/PA165_TP_LANGUAGE_SCHOOL/wiki/Student)
+* [Lecturer](https://github.com/matus-krska/PA165_TP_LANGUAGE_SCHOOL/wiki/Lecturer)
