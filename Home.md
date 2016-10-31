@@ -12,4 +12,5 @@ Both, students and lecturers, can look at their current schedule.
 
 **Additional entities:**
 * [LecturerLanguage](https://github.com/matus-krska/PA165_TP_LANGUAGE_SCHOOL/wiki/LecturerLanguage)
+
 [README](https://github.com/matus-krska/PA165_TP_LANGUAGE_SCHOOL/blob/master/README.md) file with detailed assignment
