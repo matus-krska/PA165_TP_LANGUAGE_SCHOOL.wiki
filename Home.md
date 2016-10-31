@@ -10,4 +10,6 @@ Both, students and lecturers, can look at their current schedule.
 * [Student](https://github.com/matus-krska/PA165_TP_LANGUAGE_SCHOOL/wiki/Student)
 * [Lecturer](https://github.com/matus-krska/PA165_TP_LANGUAGE_SCHOOL/wiki/Lecturer)
 
+**Additional entities:**
+* 
 [README](https://github.com/matus-krska/PA165_TP_LANGUAGE_SCHOOL/blob/master/README.md) file with detailed assignment
